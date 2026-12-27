@@ -1,16 +1,16 @@
 {
-  "latest": "1.0.7",
+  "latest": "1.0.8",
   "android": {
-    "version": "1.0.7",
-    "code": 14,
-    "url": "https://4ktayxfh7f6nr.doubao.link/spark/app/app_17hyv7dqfhn/runtime/api/v1/storage/object/bucket_aadk627isyugi/1885712695510283.apk"
+    "version": "1.0.8",
+    "code": 15,
+    "url": "https://4ktayxfh7f6nr.doubao.link/spark/app/app_17hyv7dqfhn/runtime/api/v1/storage/object/bucket_aadk627isyugi/1885713310274560.apk"
   },
   "harmony": {
-    "version": "1.0.7",
-    "code": 1000007,
-    "url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/download/v1.0.7/LearnBaoDian-1.0.7-harmony.hap"
+    "version": "1.0.8",
+    "code": 1000008,
+    "url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/download/v1.0.8/LearnBaoDian-1.0.8-harmony.hap"
   },
-  "release_url": "https://github.com/zyz520184/LearnBaoDian/releases/tag/v1.0.7",
+  "release_url": "https://github.com/zyz520184/LearnBaoDian/releases/tag/v1.0.8",
   "mirror_url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/latest",
   "updated_at": "2026-12-27"
 }
