@@ -14,7 +14,7 @@
 
 ## 下载最新版
 
-**主渠道（推荐，国内直连）**：安卓安装包走豆包云存储下载页
+**主渠道（推荐，国内直连）**：安卓与鸿蒙安装包都走豆包云存储下载页（页面里分两个按钮）
 <https://4ktayxfh7f6nr.doubao.link/app/app_17hyv7dqfhn>
 
 **备用渠道**：本仓库 [Releases](https://github.com/zyz520184/LearnBaoDian/releases/latest)
