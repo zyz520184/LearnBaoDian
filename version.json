@@ -3,12 +3,12 @@
   "android": {
     "version": "1.1.1",
     "code": 18,
-    "url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/download/v1.1.1/LearnBaoDian-1.1.1-android.apk"
+    "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BLnGbTwczo9eZGxhC8Ocd45mnVe"
   },
   "harmony": {
     "version": "1.1.1",
     "code": 1000011,
-    "url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/download/v1.1.1/LearnBaoDian-1.1.1-harmony.hap"
+    "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ftrhba66IoGoiIx8eKwc166lnpe"
   },
   "release_url": "https://github.com/zyz520184/LearnBaoDian/releases/tag/v1.1.1",
   "mirror_url": "https://gh-proxy.com/https://github.com/zyz520184/LearnBaoDian/releases/latest",
